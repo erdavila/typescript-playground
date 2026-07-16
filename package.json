@@ -1,0 +1,26 @@
+{
+  "name": "typescript-playground",
+  "version": "1.0.0",
+  "description": "TypeScript Playground",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node --enable-source-maps dist/index.js",
+    "dev": "npm run build && npm run start",
+    "format": "prettier --write .",
+    "test": "npm run build && node --enable-source-maps --test \"dist/**/*.test.js\""
+  },
+  "keywords": [
+    "cli",
+    "typescript",
+    "node"
+  ],
+  "author": "Eduardo R. D'Avila",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "prettier": "^3.9.5",
+    "typescript": "^5.7.3"
+  }
+}
